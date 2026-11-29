@@ -1,0 +1,38 @@
+html {
+  height: 100%;
+  background: 50% 50% no-repeat
+    url('data:image/svg+xml,<svg viewBox="-20 -5 60 40" width="140" xmlns="http://www.w3.org/2000/svg" opacity="0.2"><path d="M1 8l11-7 11 7v8l-11 7-11-7zm0 0l11 8 11-8m0 8L12 8 1 16M12 1v7m0 8v7" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="2"/><text x="-12" y="32" font-size="5" font-family="monospace" fill="currentColor">Built on CodePen</text></svg>');
+}
+body{
+  height:1000px;
+}
+.page{
+  background:plum;
+}
+.button {
+  /* Base styles */
+  background-color: yellow;
+  color: white;
+  padding: 12px 24px;
+  font-size: 16px;
+  font-weight: 600;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  
+  /* Smooth animation setup */
+  transition: all 0.3s ease;
+}
+
+/* Hover state styling */
+.button:hover {
+  background-color: #0056b3;
+  transform: translateY(-2px); /* Lifts the button slightly */
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* Optional: Active state when clicked */
+.button:active {
+  transform: translateY(0);
+}
