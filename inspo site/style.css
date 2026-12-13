@@ -1,0 +1,108 @@
+body {
+    height: 200;
+    width: 200;
+}
+
+.head {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 10px;
+}
+
+.menu button {
+    background-color: #ffb6c1;
+    color: white;
+    border-radius: 20px;
+}
+button:hover{
+    background-color: antiquewhite;
+}
+.menu {
+    background-color: #fd7c8fe6;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    position: relative;
+    text-align: center;
+    top: 50%;
+    bottom: 50%;
+}
+
+.head2 {
+    background: linear-gradient(to right, #ffa55f, brown);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-size: 45px;
+    font-weight: bold;
+    margin: 20px 0;
+}
+
+/* Base button defaults for nav */
+button.nav-btn {
+    background-color: black;
+    color: white;
+    padding: 8px 16px;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+
+/* --- The Image & Search Overlay Engine --- */
+
+/* 1. Parent container bounds the dimensions */
+.image {
+    position: relative;
+    display: inline-block;
+    /* Shrinks container down to image's true size */
+    margin-top: 20px;
+}
+
+/* 2. Controls image width */
+.image img {
+    display: block;
+    max-width: 400px;
+    /* Adjust this number to resize your image */
+    height: auto;
+}
+
+/* 3. Forces search pill container directly over center of image */
+.text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    /* Dead center alignment math */
+    z-index: 10;
+
+    background: rgba(255, 255, 255, 0.95);
+    padding: 8px 12px;
+    border-radius: 30px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+    /* Shadow changed to dark color to show depth */
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+/* 4. Inside Input Field Styling */
+.text input {
+    border: none;
+    background: transparent;
+    outline: none;
+    padding: 6px 10px;
+    font-size: 14px;
+}
+
+/* 5. Inside Pink Button Styling */
+.text button {
+    background-color: #ffb6c1;
+    /* Beautiful light pink matching your layout */
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: bold;
+}
